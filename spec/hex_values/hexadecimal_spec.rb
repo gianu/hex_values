@@ -429,7 +429,7 @@ describe Hexadecimal do
 
       result = 2 ** hex1
 
-      result.must_be_instance_of Fixnum
+      result.must_be_instance_of Integer
       result = 1024
     end
 

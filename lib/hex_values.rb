@@ -76,7 +76,9 @@ class String
   include FloatValuesFromString
 end
 
-class Fixnum
+# In Ruby 2.4+, Fixnum and Bignum were unified into Integer
+# For Ruby 3.0+ compatibility, use Integer instead of Fixnum
+class Integer
   alias :old_sum :+
   alias :old_min :-
   alias :old_multiply :*

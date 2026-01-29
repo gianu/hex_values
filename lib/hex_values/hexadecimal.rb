@@ -38,7 +38,7 @@ class Hexadecimal
 
   # Public: Sum two values.
   #
-  # other_obj - An Hexadecimal object, a Fixnum or a Float
+  # other_obj - An Hexadecimal object, an Integer or a Float
   #
   # Returns an Hexadecimal object, sum of the two objects.
   def +(other_obj)
@@ -47,7 +47,7 @@ class Hexadecimal
 
   # Public: Substracts two values.
   #
-  # other_obj - An Hexadecimal object, a Fixnum or a Float
+  # other_obj - An Hexadecimal object, an Integer or a Float
   #
   # Returns an Hexadecimal object, the substaction of the second object over the first.
   def -(other_obj)
@@ -57,7 +57,7 @@ class Hexadecimal
 
   # Public: Multiply two values.
   #
-  # other_obj - An Hexadecimal object, a Fixnum or a Float
+  # other_obj - An Hexadecimal object, an Integer or a Float
   #
   # Returns an Hexadecimal object, the multiplication of the operands.
   def *(other_obj)
@@ -66,7 +66,7 @@ class Hexadecimal
 
   # Public: Divide two values.
   #
-  # other_obj - An Hexadecimal object, a Fixnum or a Float
+  # other_obj - An Hexadecimal object, an Integer or a Float
   #
   # Returns an Hexadecimal object, the division of the operands.
   def /(other_obj)
@@ -75,7 +75,7 @@ class Hexadecimal
 
   # Public: Pow two values.
   #
-  # other_obj - An Hexadecimal object, a Fixnum or a Float
+  # other_obj - An Hexadecimal object, an Integer or a Float
   #
   # Returns an Hexadecimal object, the power of the operands.
   def **(other_obj)
